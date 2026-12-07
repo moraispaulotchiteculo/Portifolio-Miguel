@@ -301,4 +301,93 @@ hr{
     height: 2px;
 }
 
+
+.apresentacao{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+    
+    
+}
+  .apresentacao p {
+    text-align: justify;
+    margin: 30px 0;
+    font-size: 15px;
+    
+}
+h1{
+    font-size: 20px;
+    width: 300px;
+    text-align: center;
+    margin: auto;
+}
+
+.botao2{
+    width: 100px;
+    font-size: 10px;
+    color: black;
+}
+
+.contflex{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.contflex div{
+    border: 1px solid white;
+    text-align: center;
+    width: 95%;
+
+}
+
+
+#fotomiguel{
+    width: 300px;
+    height: 350px;
+    margin-left: 20px;
+}
+
+.aprese{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.apresentacao2 p{
+    margin: 10px ;
+    text-align: justify;
+    width: 90%;
+}
+
+.apresentacao2 h2{
+    text-align: center;
+}
+
+#portbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+#portbox div.box{
+    width: 90%;
+    height: 300px;
+    
+}
+
+hr{
+    width: 100%;
+    margin: 0px auto ;
+}
+
+
 }
