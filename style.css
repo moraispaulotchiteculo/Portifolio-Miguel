@@ -257,3 +257,21 @@ hr{
     width: 900px;
     margin: 0px auto ;
 }
+
+.caixa{
+    display: inline;
+    width: 600px;
+    height: 150px;
+    padding: 10px;
+}
+
+
+@media screen and (max-width:768px){
+    #menu{
+        display: none; 
+    }
+    header  button{
+        display: none;
+    }
+    
+}
